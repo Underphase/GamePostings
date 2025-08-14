@@ -32,4 +32,4 @@ Thumbs.db
 # Optional: test coverage output
 coverage/
 
-plan.txt
+.plan.txt
