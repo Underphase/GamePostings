@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Prisma client (генерируется командой `npx prisma generate`)
+prisma/client/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Optional: test coverage output
+coverage/
